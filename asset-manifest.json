@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Gestion-projets/static/css/main.641de556.css",
+    "main.js": "/Gestion-projets/static/js/main.c8da1c30.js",
+    "static/js/453.774eff55.chunk.js": "/Gestion-projets/static/js/453.774eff55.chunk.js",
+    "static/media/useres.jpg": "/Gestion-projets/static/media/useres.016eef0dd253485b6a58.jpg",
+    "static/media/bootstrap-icons.woff?": "/Gestion-projets/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/Gestion-projets/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/Jamal.jpg": "/Gestion-projets/static/media/Jamal.1ea888bd11f41bbe1abd.jpg",
+    "static/media/Youssef.jpg": "/Gestion-projets/static/media/Youssef.fa6ebd36e35366f246ab.jpg",
+    "index.html": "/Gestion-projets/index.html",
+    "main.641de556.css.map": "/Gestion-projets/static/css/main.641de556.css.map",
+    "main.c8da1c30.js.map": "/Gestion-projets/static/js/main.c8da1c30.js.map",
+    "453.774eff55.chunk.js.map": "/Gestion-projets/static/js/453.774eff55.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.641de556.css",
+    "static/js/main.c8da1c30.js"
+  ]
+}
