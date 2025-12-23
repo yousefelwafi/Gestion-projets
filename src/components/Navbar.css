@@ -1,0 +1,33 @@
+.access-btn {
+  display: inline-flex;   
+  align-items: center;    
+  justify-content: center;   
+  width: auto;              
+  padding: 12px 24px;        
+  background: #0d6efd;      
+  color: #fff;                     
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 16px;
+  gap: 12px;                       
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.access-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.access-btn:hover .arrow {
+  transform: translateX(4px); 
+}
